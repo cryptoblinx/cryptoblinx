@@ -2,6 +2,12 @@
 
 > I build tools and Claude Code skill packs, and I publish what I learn from shipping them. Everything here is free and open source.
 
+## Games
+
+| Repo | What it does |
+|---|---|
+| [wizard-cat-cafe](https://github.com/cryptoblinx/wizard-cat-cafe) | A short Three.js game: walk a three-floor office, help the cats, and approve what the agents do |
+
 ## Skill packs for Claude Code
 
 | Repo | What it does |

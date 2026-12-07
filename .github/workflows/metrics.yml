@@ -23,5 +23,5 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           plugin_repositories: yes
-          plugin_repositories_featured: verify-before-done, guard-audit, windows-agent-survival, agent-builder-rules, sales-skills, linkedin-poster
+          plugin_repositories_featured: wizard-cat-cafe, verify-before-done, guard-audit, windows-agent-survival, agent-builder-rules, sales-skills, linkedin-poster
           plugin_repositories_order: featured
