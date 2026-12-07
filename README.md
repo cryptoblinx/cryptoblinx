@@ -1,0 +1,26 @@
+<h1 align="center">Hi, I'm cryptoblinx 👋</h1>
+
+> I build tools and Claude Code skill packs, and I publish what I learn from shipping them. Everything here is free and open source.
+
+## Skill packs for Claude Code
+
+| Repo | What it does |
+|---|---|
+| [verify-before-done](https://github.com/cryptoblinx/verify-before-done) | Testing habits that make "it's fixed" true |
+| [guard-audit](https://github.com/cryptoblinx/guard-audit) | Security review lessons for auth, APIs, webhooks and logs |
+| [windows-agent-survival](https://github.com/cryptoblinx/windows-agent-survival) | Windows traps for people running coding agents |
+| [agent-builder-rules](https://github.com/cryptoblinx/agent-builder-rules) | Code for the mechanics, the model for the judgment |
+| [sales-skills](https://github.com/cryptoblinx/sales-skills) | Sales conversations in text, from the first message to walking away |
+
+## Tools
+
+| Repo | What it does |
+|---|---|
+| [linkedin-poster](https://github.com/cryptoblinx/linkedin-poster) | Schedule image and carousel posts to LinkedIn through the official API |
+
+## Metrics
+
+![Metrics](/github-metrics.svg)
+
+***
+_Metrics by [lowlighter/metrics](https://github.com/lowlighter/metrics)_
