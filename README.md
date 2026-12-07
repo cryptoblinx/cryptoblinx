@@ -2,6 +2,12 @@
 
 > I build tools and Claude Code skill packs, and I publish what I learn from shipping them. Everything here is free and open source.
 
+## Business portfolio
+
+| Repo | What it does |
+|---|---|
+| [jose-zancudo-portfolio](https://github.com/cryptoblinx/jose-zancudo-portfolio) | Business site: AI agents and a second brain for companies, in English and Spanish. Live at [zancudo-portfolio.vercel.app](https://zancudo-portfolio.vercel.app). |
+
 ## Games
 
 | Repo | What it does |
