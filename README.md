@@ -28,6 +28,7 @@
 
 | Repo | What it does |
 |---|---|
+| [eu-ai-act-agent](https://github.com/cryptoblinx/eu-ai-act-agent) | Compliance agent for the EU AI Act. Answers with citations from the official texts. Not legal advice. |
 | [linkedin-poster](https://github.com/cryptoblinx/linkedin-poster) | Schedule image and carousel posts to LinkedIn through the official API |
 
 ## Metrics
