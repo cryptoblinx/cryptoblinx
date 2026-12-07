@@ -6,7 +6,7 @@
 
 | Repo | What it does |
 |---|---|
-| [jose-zancudo-portfolio](https://github.com/cryptoblinx/jose-zancudo-portfolio) | Business site: AI agents and a second brain for companies, in English and Spanish. Live at [zancudo-portfolio.vercel.app](https://zancudo-portfolio.vercel.app). |
+| [businessportfolio](https://github.com/cryptoblinx/businessportfolio) | Business site: AI agents and a second brain for companies, in English and Spanish. Live at [zancudo-portfolio.vercel.app](https://zancudo-portfolio.vercel.app). |
 
 ## Games
 
