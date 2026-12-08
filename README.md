@@ -8,11 +8,13 @@
 |---|---|
 | [businessportfolio](https://github.com/cryptoblinx/businessportfolio) | Business site: AI agents and a second brain for companies, in English and Spanish. Live at [zancudo-portfolio.vercel.app](https://zancudo-portfolio.vercel.app). |
 
-## Games
+## Rust tools
 
 | Repo | What it does |
 |---|---|
-| [wizard-cat-cafe](https://github.com/cryptoblinx/wizard-cat-cafe) | A short Three.js game: walk a three-floor office, help the cats, and approve what the agents do |
+| [rag-mcp-rs](https://github.com/cryptoblinx/rag-mcp-rs) | Read-only MCP server for RAG search. Returns capped chunks for agents. |
+| [twenty-mcp-rs](https://github.com/cryptoblinx/twenty-mcp-rs) | Read-only MCP server for Twenty CRM. GET-only tools with context caps for agents. |
+| [recognize-mcp-rs](https://github.com/cryptoblinx/recognize-mcp-rs) | Read-only MCP tool that pulls emails, UUIDs, dates and amounts out of text. No LLM. |
 
 ## Skill packs for Claude Code
 
@@ -23,6 +25,12 @@
 | [windows-agent-survival](https://github.com/cryptoblinx/windows-agent-survival) | Windows traps for people running coding agents |
 | [agent-builder-rules](https://github.com/cryptoblinx/agent-builder-rules) | Code for the mechanics, the model for the judgment |
 | [sales-skills](https://github.com/cryptoblinx/sales-skills) | Sales conversations in text, from the first message to walking away |
+
+## Games
+
+| Repo | What it does |
+|---|---|
+| [wizard-cat-cafe](https://github.com/cryptoblinx/wizard-cat-cafe) | A short Three.js game: walk a three-floor office, help the cats, and approve what the agents do |
 
 ## Tools
 
