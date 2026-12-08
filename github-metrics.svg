@@ -397,7 +397,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/agent-raft</span>
-                                        <span>created 11 hours ago</span>
+                                        <span>created 12 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Agent infrastructure optimization: Agent Host + tool raft. Less RAM, fewer tokens, unable to wander.</div>
@@ -656,7 +656,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/rustlearningapp</span>
-                                        <span>created 11 hours ago</span>
+                                        <span>created 12 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">English study desk for the Rust book, Grow, and Master.</div>
@@ -709,7 +709,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/eu-ai-act-agent</span>
-                                        <span>created 16 hours ago</span>
+                                        <span>created 17 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">An open-source compliance information agent for the EU AI Act. It answers with citations from the official texts. Not legal advice.</div>
@@ -2172,7 +2172,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 8 Dec 2026, 13:35:55 (timezone UTC) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 8 Dec 2026, 13:58:32 (timezone UTC) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
