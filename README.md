@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm cryptoblinx 👋</h1>
+<h1 align="center">Hi, I'm SystemStacker_</h1>
 
 > I build tools and Claude Code skill packs, and I publish what I learn from shipping them. Everything here is free and open source.
 
