@@ -12,10 +12,11 @@
 
 | Repo | What it does |
 |---|---|
-| [agent-raft](https://github.com/cryptoblinx/agent-raft) | Parent of the three tools below. Shared Agent Host and tool raft: less RAM, fewer tokens, unable to wander. |
+| [agent-raft](https://github.com/cryptoblinx/agent-raft) | Parent of the four MCP tools that follow. Shared Agent Host and tool raft: less RAM, fewer tokens, unable to wander. |
 | [rag-mcp-rs](https://github.com/cryptoblinx/rag-mcp-rs) | Part of Agent Raft. Read-only RAG search that returns capped chunks. |
 | [twenty-mcp-rs](https://github.com/cryptoblinx/twenty-mcp-rs) | Part of Agent Raft. Read-only Twenty CRM tools, GET only. |
 | [recognize-mcp-rs](https://github.com/cryptoblinx/recognize-mcp-rs) | Part of Agent Raft. Pulls emails, UUIDs, dates and amounts from text. No LLM. |
+| [redact-mcp-rs](https://github.com/cryptoblinx/redact-mcp-rs) | Part of Agent Raft. Read-only tool that redacts emails, phones, amounts and UUIDs from text. |
 | [rustlearningapp](https://github.com/cryptoblinx/rustlearningapp) | An application to study and learn Rust. |
 
 ## Skill packs for Claude Code
