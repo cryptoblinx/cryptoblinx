@@ -12,9 +12,10 @@
 
 | Repo | What it does |
 |---|---|
-| [rag-mcp-rs](https://github.com/cryptoblinx/rag-mcp-rs) | Read-only MCP server for RAG search. Returns capped chunks for agents. |
-| [twenty-mcp-rs](https://github.com/cryptoblinx/twenty-mcp-rs) | Read-only MCP server for Twenty CRM. GET-only tools with context caps for agents. |
-| [recognize-mcp-rs](https://github.com/cryptoblinx/recognize-mcp-rs) | Read-only MCP tool that pulls emails, UUIDs, dates and amounts out of text. No LLM. |
+| [agent-raft](https://github.com/cryptoblinx/agent-raft) | Parent of the three tools below. Shared Agent Host and tool raft: less RAM, fewer tokens, unable to wander. |
+| [rag-mcp-rs](https://github.com/cryptoblinx/rag-mcp-rs) | Part of Agent Raft. Read-only RAG search that returns capped chunks. |
+| [twenty-mcp-rs](https://github.com/cryptoblinx/twenty-mcp-rs) | Part of Agent Raft. Read-only Twenty CRM tools, GET only. |
+| [recognize-mcp-rs](https://github.com/cryptoblinx/recognize-mcp-rs) | Part of Agent Raft. Pulls emails, UUIDs, dates and amounts from text. No LLM. |
 
 ## Skill packs for Claude Code
 
