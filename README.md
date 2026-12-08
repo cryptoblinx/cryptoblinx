@@ -16,6 +16,7 @@
 | [rag-mcp-rs](https://github.com/cryptoblinx/rag-mcp-rs) | Part of Agent Raft. Read-only RAG search that returns capped chunks. |
 | [twenty-mcp-rs](https://github.com/cryptoblinx/twenty-mcp-rs) | Part of Agent Raft. Read-only Twenty CRM tools, GET only. |
 | [recognize-mcp-rs](https://github.com/cryptoblinx/recognize-mcp-rs) | Part of Agent Raft. Pulls emails, UUIDs, dates and amounts from text. No LLM. |
+| [rustlearningapp](https://github.com/cryptoblinx/rustlearningapp) | An application to study and learn Rust. |
 
 ## Skill packs for Claude Code
 
