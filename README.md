@@ -35,6 +35,12 @@
 |---|---|
 | [wizard-cat-cafe](https://github.com/cryptoblinx/wizard-cat-cafe) | A short Three.js game: walk a three-floor office, help the cats, and approve what the agents do |
 
+## Apps
+
+| Repo | What it does |
+|---|---|
+| [russian-learning-easy-A1](https://github.com/cryptoblinx/russian-learning-easy-A1) | Personal Russian study app (A1-A2) for the iPhone: spaced repetition, pronunciation practice and an AI voice tutor that sticks to the book. Non-commercial. |
+
 ## Tools
 
 | Repo | What it does |
