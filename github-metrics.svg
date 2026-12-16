@@ -344,7 +344,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/nod</span>
-                                        <span>created 7 days ago</span>
+                                        <span>created 8 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Open-source cold email with AI agents that wait for your nod. Self-hosted alternative to Instantly. AGPL-3.0.</div>
@@ -444,7 +444,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/agent-raft</span>
-                                        <span>created 7 days ago</span>
+                                        <span>created 8 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Agent infrastructure optimization: Agent Host + tool raft. Less RAM, fewer tokens, unable to wander.</div>
@@ -650,7 +650,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/redact-mcp-rs</span>
-                                        <span>created 7 days ago</span>
+                                        <span>created 8 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Read-only MCP tool that redacts emails, phones, amounts and UUIDs from text (Agent Raft)</div>
@@ -703,7 +703,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/rustlearningapp</span>
-                                        <span>created 7 days ago</span>
+                                        <span>created 8 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">English study desk for the Rust book, Grow, and Master.</div>
@@ -915,7 +915,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/verify-before-done</span>
-                                        <span>created 8 days ago</span>
+                                        <span>created 9 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Claude Code skills that make "it's fixed" true: ten checks for when a change looks done and isn't</div>
@@ -968,7 +968,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/guard-audit</span>
-                                        <span>created 8 days ago</span>
+                                        <span>created 9 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Claude Code skills for reviewing auth, tokens, webhooks, proxies, logs and error messages, each from a real defect</div>
@@ -1021,7 +1021,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/windows-agent-survival</span>
-                                        <span>created 8 days ago</span>
+                                        <span>created 9 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Claude Code skills for the Windows traps that quietly break coding agents: pipes, quoting, CRLF, scheduled tasks</div>
@@ -1074,7 +1074,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/agent-builder-rules</span>
-                                        <span>created 8 days ago</span>
+                                        <span>created 9 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Claude Code skills for building LLM agents: code does the mechanics, the model does the judgment</div>
@@ -2277,7 +2277,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 16 Dec 2026, 02:10:59 (timezone UTC) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 16 Dec 2026, 13:59:00 (timezone UTC) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
