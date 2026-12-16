@@ -40,7 +40,7 @@
 | Repo | What it does |
 |---|---|
 | [nod](https://github.com/cryptoblinx/nod) | Self-hosted cold email. Drafts each message and sends it only after a person approves it. |
-| [nod-site](https://github.com/cryptoblinx/nod-site) | Website of nod: what it does, how to install it, and the approval flow. |
+| [nod-site](https://github.com/cryptoblinx/nod-site) | One-page website of nod. Live at [cryptoblinx.github.io/nod-site](https://cryptoblinx.github.io/nod-site/). |
 | [eu-ai-act-agent](https://github.com/cryptoblinx/eu-ai-act-agent) | Compliance agent for the EU AI Act. Answers with citations from the official texts. Not legal advice. |
 | [linkedin-poster](https://github.com/cryptoblinx/linkedin-poster) | Schedule image and carousel posts to LinkedIn through the official API |
 
