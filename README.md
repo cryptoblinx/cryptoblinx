@@ -39,6 +39,7 @@
 
 | Repo | What it does |
 |---|---|
+| [opendine](https://github.com/cryptoblinx/opendine) | Self-hosted restaurant bookings, waitlist and takeaway orders, with a web app, a mobile app and an agent API. FastAPI, Next.js and Expo; runs with Docker. |
 | [russian-learning-easy-A1](https://github.com/cryptoblinx/russian-learning-easy-A1) | Personal Russian study app (A1-A2) for the iPhone: spaced repetition, pronunciation practice and an AI voice tutor that sticks to the book. Non-commercial. |
 
 ## Tools
