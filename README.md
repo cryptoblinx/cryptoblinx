@@ -51,6 +51,7 @@
 | [eu-ai-act-agent](https://github.com/cryptoblinx/eu-ai-act-agent) | Compliance agent for the EU AI Act. Answers with citations from the official texts. Not legal advice. |
 | [linkedin-poster](https://github.com/cryptoblinx/linkedin-poster) | Schedule image and carousel posts to LinkedIn through the official API |
 | [ram-monitor](https://github.com/cryptoblinx/ram-monitor) | Tiny Windows console monitor that shows where your RAM goes when you run many Claude Code sessions: unused MCP connectors, idle sessions, orphans. |
+| [claude-session-kit](https://github.com/cryptoblinx/claude-session-kit) | Park MCP servers you rarely use and get a one-line status when a Claude Code session opens: connectors on or parked, local services up or down. Stdlib-only Python. |
 
 ## Metrics
 
