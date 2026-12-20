@@ -50,6 +50,7 @@
 | [nod-site](https://github.com/cryptoblinx/nod-site) | One-page website of nod. Live at [cryptoblinx.github.io/nod-site](https://cryptoblinx.github.io/nod-site/). |
 | [eu-ai-act-agent](https://github.com/cryptoblinx/eu-ai-act-agent) | Compliance agent for the EU AI Act. Answers with citations from the official texts. Not legal advice. |
 | [linkedin-poster](https://github.com/cryptoblinx/linkedin-poster) | Schedule image and carousel posts to LinkedIn through the official API |
+| [ram-monitor](https://github.com/cryptoblinx/ram-monitor) | Tiny Windows console monitor that shows where your RAM goes when you run many Claude Code sessions: unused MCP connectors, idle sessions, orphans. |
 
 ## Metrics
 
