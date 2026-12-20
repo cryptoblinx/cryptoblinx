@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -51,7 +51,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
                             </svg>
-                            Contributed to 22 repositories
+                            Contributed to 23 repositories
                         </div>
                     </section>
                 </div>
@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            3841 Commits
+                            3910 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -81,7 +81,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                             </svg>
-                            135 Pull requests opened
+                            147 Pull requests opened
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -145,7 +145,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
                             </svg>
-                            22 Repositories
+                            23 Repositories
                         </h2>
                         <div class="row">
                             <section>
@@ -159,7 +159,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z"/>
                                     </svg>
-                                    0 Releases
+                                    1 Release
                                 </div>
                                 <div class="field">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="250.53979509716777" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="250.53979509716777" y="0" width="125.8408842447266" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="376.3806793418944" y="0" width="46.58436580947122" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="422.9650451513656" y="0" width="18.81162521426645" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="441.77667036563207" y="0" width="10.053123566039996" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="451.82979393167204" y="0" width="5.448754019202402" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="457.2785479508745" y="0" width="2.2277875434386556" height="8" fill="#ff5a03"/>
-                    <rect mask="url(#languages-bar)" x="459.50633549431313" y="0" width="0.49366450568691606" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="245.0730482976228" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="245.0730482976228" y="0" width="123.09505198710072" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="368.1681002847235" y="0" width="45.567900809972855" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="413.73600109469635" y="0" width="28.438300030221228" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="442.1743011249176" y="0" width="9.833765674976163" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="452.00806679989375" y="0" width="5.329862892208264" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="457.337929692102" y="0" width="2.1791774995993674" height="8" fill="#ff5a03"/>
+                    <rect mask="url(#languages-bar)" x="459.5171071917014" y="0" width="0.48289280829861797" height="8" fill="#012456"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -297,7 +297,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/businessportfolio</span>
-                                        <span>created 12 days ago</span>
+                                        <span>created 13 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Zancudo portfolio: AI agents and second brains for companies. Astro + Three.js.</div>
@@ -344,7 +344,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/nod</span>
-                                        <span>created 11 days ago</span>
+                                        <span>created 12 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Open-source cold email with AI agents that wait for your nod. Self-hosted alternative to Instantly. AGPL-3.0.</div>
@@ -397,7 +397,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/nod-site</span>
-                                        <span>created 11 days ago</span>
+                                        <span>created 12 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Website of nod, open-source cold email with AI agents that wait for your nod.</div>
@@ -809,7 +809,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/wizard-cat-cafe</span>
-                                        <span>created 12 days ago</span>
+                                        <span>created 13 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">A short browser 3D game: walk a three-floor cat office, help the cats, and approve what the agents do.</div>
@@ -915,7 +915,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/verify-before-done</span>
-                                        <span>created 12 days ago</span>
+                                        <span>created 13 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Claude Code skills that make "it's fixed" true: ten checks for when a change looks done and isn't</div>
@@ -968,7 +968,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/guard-audit</span>
-                                        <span>created 12 days ago</span>
+                                        <span>created 13 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Claude Code skills for reviewing auth, tokens, webhooks, proxies, logs and error messages, each from a real defect</div>
@@ -1021,7 +1021,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/windows-agent-survival</span>
-                                        <span>created 12 days ago</span>
+                                        <span>created 13 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Claude Code skills for the Windows traps that quietly break coding agents: pipes, quoting, CRLF, scheduled tasks</div>
@@ -1074,7 +1074,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/agent-builder-rules</span>
-                                        <span>created 12 days ago</span>
+                                        <span>created 13 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Claude Code skills for building LLM agents: code does the mechanics, the model does the judgment</div>
@@ -1127,7 +1127,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/sales-skills</span>
-                                        <span>created 13 days ago</span>
+                                        <span>created 14 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">13 Claude Code skills for sales conversations in text: cold outreach, objections, pricing, closing, walking away</div>
@@ -1180,7 +1180,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>cryptoblinx/linkedin-poster</span>
-                                        <span>created 13 days ago</span>
+                                        <span>created 14 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Schedule image and carousel posts to your personal LinkedIn profile through the official API</div>
@@ -1273,7 +1273,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~18.13
+                            Average per day at ~18.15
                         </div>
                     </section>
                 </div>
@@ -2249,10 +2249,10 @@
                                 <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.294797687861272 0,4.294797687861272 z"/>
                                 <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.294797687861272 1.7,5.294797687861272 z"/>
                             </g>
-                            <g transform="translate(-10.2, 10.647398843930635)">
+                            <g transform="translate(-10.2, 10.508670520231213)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.352601156069364 0,2.352601156069364 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.352601156069364 1.7,3.352601156069364 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.491329479768786 0,2.491329479768786 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.491329479768786 1.7,3.491329479768786 z"/>
                             </g>
                         </g>
                     </g>
@@ -2260,7 +2260,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 20 Dec 2026, 09:01:02 (timezone UTC) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 20 Dec 2026, 20:09:29 (timezone UTC) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
